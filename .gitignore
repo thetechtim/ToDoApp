@@ -18,3 +18,5 @@ linux/flutter/ephemeral/
 .vscode/
 *.iml
 .DS_Store
+# Widget Preview related
+.widget_preview/
