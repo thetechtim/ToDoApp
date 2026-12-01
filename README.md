@@ -146,4 +146,3 @@ Der Start der iPhone-App richtet das Widget noch nicht automatisch ein. Dafür m
 ## Windows- und Linux-Desktop-App
 
 Beim ersten Start versucht die Desktop-App, sich für den automatischen Start bei der Benutzeranmeldung einzutragen. Sie zeigt dann eine Systemmeldung mit den nächsten offenen Aufgaben. Du kannst die App jederzeit öffnen, um alle Todos zu sehen.
-
